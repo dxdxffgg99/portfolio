@@ -1,0 +1,25 @@
+# dxdxffg (이광민)
+
+> 웹, 시스템 개발자 이광민(dxdxffg)의 포트폴리오입니다. C, JavaScript, Linux를 다루며 MDN 등 오픈소스에 기여합니다.
+
+- Role: System, Web
+- Location: Korea (UTC+9)
+- System: C, Linux
+- Web: HTML, CSS, JavaScript, WebAssembly
+
+## Portfolio
+
+- [포트폴리오](https://dxdxffg.dev/): 기여 내역, 소개, 기술, 연락처를 담은 단일 페이지
+
+## Contributions
+
+- [mdn/content #46235](https://github.com/mdn/content/pull/46235): MDN 영어 원문에서 어색한 React 지시어 링크 수정
+- [mdn/translated-content #39062](https://github.com/mdn/translated-content/pull/39062): MDN 한국어 JavaScript 가이드의 깨진 제목 링크 수정
+- [mdn/translated-content #38274](https://github.com/mdn/translated-content/pull/38274): MDN 한국어 private 문서 코드 블록 위치 수정
+- [aclspv/essential #1](https://github.com/aclspv/essential/pull/1): C 계열 소스를 SPIR-V로 컴파일하는 프로젝트의 함수 시그니처를 새 타입 별칭으로 정리
+
+## Contact
+
+- [GitHub](https://github.com/dxdxffgg99): dxdxffgg99
+- [LinkedIn](https://www.linkedin.com/in/%EA%B4%91%EB%AF%BC-%EC%9D%B4-a69970394/): 이광민
+- [PGP key](https://dxdxffg.dev/pgp.asc): PGP 공개 키
